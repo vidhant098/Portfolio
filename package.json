@@ -1,0 +1,21 @@
+{
+  "name": "vidhant-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D animated React and Three.js portfolio for Vidhant Shriwas.",
+  "type": "module",
+  "scripts": {
+    "dev": "python -m http.server 5500 --bind 127.0.0.1",
+    "start": "python -m http.server 5500 --bind 127.0.0.1",
+    "check": "node --check main.js"
+  },
+  "keywords": [
+    "portfolio",
+    "react",
+    "threejs",
+    "tailwind",
+    "github-pages"
+  ],
+  "author": "Vidhant Shriwas",
+  "license": "MIT"
+}
